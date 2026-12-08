@@ -1,5 +1,10 @@
 # NoGamble 🎰🚫
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Build](https://github.com/itz0cat/NoGamble/actions/workflows/build.yml/badge.svg)](https://github.com/itz0cat/NoGamble/actions/workflows/build.yml)
+[![Minecraft](https://img.shields.io/badge/Minecraft-1.21.11%20%7C%2026.1.2-62B47A)](README.md)
+[![Fabric](https://img.shields.io/badge/Loader-Fabric-DBD0B4)](README.md)
+
 A client-side Fabric mod for Minecraft that blocks in-game gambling commands (such as `/cf`, `/coinflip`, `/jackpot`) to prevent accidental or impulsive gambling on servers.
 
 Supports **Minecraft 1.21.11** (Java 21) and **Minecraft 26.1.2** (Java 25) from a clean, unified multi-version codebase.
