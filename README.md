@@ -6,6 +6,10 @@ Supports **Minecraft 1.21.11** (Java 21) and **Minecraft 26.1.2** (Java 25) from
 
 ---
 
+## 📸 Preview
+
+![NoGamble Minecraft chat preview blocking /cf](docs/screenshots/nogamble-chat-preview.png)
+
 ## 🎯 Features
 
 - **Outgoing Command Interception**: Intercepts command executions before they are sent over the network using Fabric API's `ClientSendMessageEvents.ALLOW_COMMAND`.
